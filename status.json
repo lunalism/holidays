@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:41:49.183025+00:00",
+  "generated_at": "2026-12-09T05:56:41.955117+00:00",
   "feeds": {
     "kr": {
       "path": "feeds/kr.ics",
@@ -194,7 +194,7 @@
   },
   "kasi_key": {
     "expires_on": "2028-08-08",
-    "days_left": 610,
+    "days_left": 608,
     "min_days": 60
   }
 }
