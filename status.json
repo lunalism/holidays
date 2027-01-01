@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T01:57:56.686860+00:00",
+  "generated_at": "2027-01-01T01:57:48.708709+00:00",
   "feeds": {
     "kr": {
       "path": "feeds/kr.ics",
-      "events": 234,
+      "events": 259,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
-      "provisional_events": 57
+      "provisional_events": 82
     },
     "jp": {
       "path": "feeds/jp.ics",
@@ -48,127 +48,127 @@
     },
     "de": {
       "path": "feeds/de.ics",
-      "events": 108,
+      "events": 117,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_be": {
       "path": "feeds/de_be.ics",
-      "events": 123,
+      "events": 133,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_by": {
       "path": "feeds/de_by.ics",
-      "events": 144,
+      "events": 156,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_he": {
       "path": "feeds/de_he.ics",
-      "events": 120,
+      "events": 130,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_hh": {
       "path": "feeds/de_hh.ics",
-      "events": 120,
+      "events": 130,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_nw": {
       "path": "feeds/de_nw.ics",
-      "events": 132,
+      "events": 143,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_sh": {
       "path": "feeds/de_sh.ics",
-      "events": 120,
+      "events": 130,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_bw": {
       "path": "feeds/de_bw.ics",
-      "events": 144,
+      "events": 156,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_ni": {
       "path": "feeds/de_ni.ics",
-      "events": 120,
+      "events": 130,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_rp": {
       "path": "feeds/de_rp.ics",
-      "events": 132,
+      "events": 143,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_bb": {
       "path": "feeds/de_bb.ics",
-      "events": 144,
+      "events": 156,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_hb": {
       "path": "feeds/de_hb.ics",
-      "events": 120,
+      "events": 130,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_mv": {
       "path": "feeds/de_mv.ics",
-      "events": 129,
+      "events": 140,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     },
     "de_sn": {
       "path": "feeds/de_sn.ics",
-      "events": 132,
+      "events": 143,
       "range": {
         "start": "2020-01-01",
-        "end": "2031-12-31"
+        "end": "2032-12-31"
       },
       "provisional_events": 0
     }
@@ -194,7 +194,7 @@
   },
   "kasi_key": {
     "expires_on": "2028-08-08",
-    "days_left": 587,
+    "days_left": 585,
     "min_days": 60
   }
 }
